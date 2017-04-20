@@ -53,3 +53,7 @@ Let's go ahead and stage the html file we created. Go ahead and press **stage al
 like shipping the staged changes in our loading dock. To commit, we need to provide a brief description of what
 the change is about. Writing a good commit message is an [art](https://alistapart.com/article/the-art-of-the-commit) in itself, but we'll just stick to the basics. Once you have the message written in the commit message box, press **commit**.
 
+Congratulations, you have made your first Git commit! If you look at the center box, you'll see that our new commit is showing up at the very top. Git keeps track of all the history of changes that we make to our files. As you keep adding
+commits, the visual history and the commit messages will give you a good overview of the progress you've made. Remember
+to commit often!
+
