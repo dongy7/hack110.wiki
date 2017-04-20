@@ -22,6 +22,10 @@ a web browser where you'll need to login in to allow GitKraken access to our Git
 
 When you're done, exit the preferences menu by click on **Exit Preferences** at the top left.
 
+### Atom
+To create our web page, we'll need to use a text editor. The one I'll be showing you is [Atom](https://atom.io/).
+It has a lot of great plugins that make web development much easier. Download and install Atom to your computer.
+
 ### Creating a Web Page
 Now that we have our profile set up, we'll be creating the repository that will contain our web page. The way web pages are represented is through a language called [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). It tells the web browser the structure of our web page and the various contents contained like text and images. 
 
