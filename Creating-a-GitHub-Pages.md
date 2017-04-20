@@ -22,6 +22,14 @@ a web browser where you'll need to login in to allow GitKraken access to our Git
 
 When you're done, exit the preferences menu by click on **Exit Preferences** at the top left.
 
+### Creating our repository
+Now that we have setup Git and GitHub, we'll create a new repository that will contain our web page.
+Click the file icon on the top left and then go to **Init** then **GitHub.com**. Select your GitHub
+account and name the repository as **<username>.github.io**, replacing *<username>* with your GitHub username.
+Then, create a new folder called **<username>.github.io** in your computer by click on **Browse**. Select the folder
+that you just created. When you're done click **Create Repository and Clone**. This will create the repository
+on our local computer as well as on GitHub.
+
 ### Atom
 To create our web page, we'll need to use a text editor. The one I'll be showing you is [Atom](https://atom.io/).
 It has a lot of great plugins that make web development much easier. Download and install Atom to your computer.
