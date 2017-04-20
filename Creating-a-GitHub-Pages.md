@@ -48,3 +48,8 @@ we want to ship. If you click on the file name, you'll see the html page that we
 in the previous part highlighted in green. The green means that these lines were added from the
 previous version. If you deleted a line, then you'll see that line highlighted in red. 
 
+#### Staging Changes
+Let's go ahead and stage the html file we created. Go ahead and press **stage all changes** button on the top right corner. You can see our file is now staged. Next, we'll commit the staged files. You can think of this step as 
+like shipping the staged changes in our loading dock. To commit, we need to provide a brief description of what
+the change is about. Writing a good commit message is an [art](https://alistapart.com/article/the-art-of-the-commit) in itself, but we'll just stick to the basics. Once you have the message written in the commit message box, press **commit**.
+
