@@ -41,7 +41,7 @@ This is a basic HTML describing a page with a title and a paragraph.
 
 Save the file by going to **File** then **Save**.
 
-### Pushing to GitHub
+### Making our first commit
 Head back to GitKraken. You should notice that we have an unstaged file. You can think
 of the staging area as like a loading dock where we place the changes to the files that
 we want to ship. If you click on the file name, you'll see the html page that we created
