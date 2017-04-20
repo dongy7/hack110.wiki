@@ -15,6 +15,13 @@ We'll first set up our user profile. Git will use this information to identify t
 
 Next, go to **Profiles** and then click on **Add A Profile**. Enter your name and the email address that you used to sign up with GitHub.
 
+#### Connecting to GitHub
+Next, we'll connect our GitHub account so that we can sync our local project with GitHub.
+In **Preferences**, select the **Authentication** tab. Click the **Connect to GitHub** button and it will
+a web browser where you'll need to login in to allow GitKraken access to our GitHub account.
+
+When you're done, exit the preferences menu by click on **Exit Preferences** at the top left.
+
 ### Creating a Web Page
 Now that we have our profile set up, we'll be creating the repository that will contain our web page. The way web pages are represented is through a language called [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). It tells the web browser the structure of our web page and the various contents contained like text and images. 
 
