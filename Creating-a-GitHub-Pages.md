@@ -57,3 +57,13 @@ Congratulations, you have made your first Git commit! If you look at the center 
 commits, the visual history and the commit messages will give you a good overview of the progress you've made. Remember
 to commit often!
 
+### Pushing to GitHub
+So far we've been working with our local repository on our computer. To share our changes with the world,
+we need to *push* the commits that we've made to a remote repository that is on the internet. Thankfully,
+GitKraken has already created the repository for us on GitHub. All we need to do now is push our changes.
+Simply click the **Push** button on the top menu. Your changes should now be synced with the GitHub remote repository.
+
+Navigate to **<username>.github.io** in your web browser, replace *<username>* with your GitHub username.
+You should see the following page. Congratulations, you have created your own GitHub pages! Currently
+our page looks very empty and simple. In our next presentation, we'll be showing you how to customize this page
+with HTML and CSS.
