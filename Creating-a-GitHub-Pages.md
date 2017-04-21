@@ -1,6 +1,18 @@
 ## Introduction
 In this tutorial, I'll be walking you through how to create you own GitHub Pages that you will use to create the intro page for the project you'll be making during the Hackathon! 
 
+##### Table of Contents
+- [Setup](#setup)
+  - [GitHub](#GitHub)
+  - [GitKraken](#GitKraken)
+  - [Atom](#Atom)
+- [Building a Web Page]
+  - [Creating a Web Page](#creating-a-web-page)
+  - [Making our first commit](#making-our-first-commit)
+    - [Staging Changes](#staging-changes)
+    - [Pushing to GitHub](#pushing-to-github)
+
+
 ### GitHub
 
 First head over to [GitHub](https://github.com/) and sign up for an account. 
