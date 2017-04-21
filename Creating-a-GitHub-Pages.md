@@ -119,7 +119,7 @@ we need to *push* the commits that we've made to a remote repository that is on 
 GitKraken has already created the repository for us on GitHub. All we need to do now is push our changes.
 Simply click the **Push** button on the top menu. Your changes should now be synced with the GitHub remote repository.
 
-Navigate to **\<username\>.github.io** in your web browser, replace *<username>* with your GitHub username.
+Navigate to **\<username\>.github.io** in your web browser, replacing *\<username\>* with your GitHub username.
 You should see the following page. 
 
 [[https://github.com/dongy7/hack110/blob/master/img/hello.PNG]]
