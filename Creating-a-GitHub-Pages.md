@@ -47,6 +47,8 @@ Now that we have our profile set up, we'll be creating the repository that will 
 
 Open up Atom and open the directory that you used to create your repository by going to **File** then **Open Folder** and then selecting the repository location.
 
+[[https://github.com/dongy7/hack110/blob/master/img/newfile.png]]
+
 Add the following content into the new file that we created:
 ```html
 <!DOCTYPE html>
@@ -69,9 +71,15 @@ in the previous part highlighted in green. The green means that these lines were
 previous version. If you deleted a line, then you'll see that line highlighted in red. 
 
 #### Staging Changes
-Let's go ahead and stage the html file we created. Go ahead and press **stage all changes** button on the top right corner. You can see our file is now staged. Next, we'll commit the staged files. You can think of this step as 
+Let's go ahead and stage the html file we created. Go ahead and press **stage all changes** button on the top right corner. You can see our file is now staged. 
+
+[[https://github.com/dongy7/hack110/blob/master/img/staged.PNG]]
+
+Next, we'll commit the staged files. You can think of this step as 
 like shipping the staged changes in our loading dock. To commit, we need to provide a brief description of what
 the change is about. Writing a good commit message is an [art](https://alistapart.com/article/the-art-of-the-commit) in itself, but we'll just stick to the basics. Once you have the message written in the commit message box, press **commit**.
+
+[[https://github.com/dongy7/hack110/blob/master/img/commit.PNG]]
 
 Congratulations, you have made your first Git commit! If you look at the center box, you'll see that our new commit is showing up at the very top. Git keeps track of all the history of changes that we make to our files. As you keep adding
 commits, the visual history and the commit messages will give you a good overview of the progress you've made. Remember
