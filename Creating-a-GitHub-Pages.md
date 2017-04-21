@@ -55,7 +55,7 @@ on our local computer as well as on GitHub.
 
 ### Atom
 To create our web page, we'll need to use a text editor. The one I'll be showing you is [Atom](https://atom.io/).
-It has a lot of great plugins that make web development much easier. Download and install Atom to your computer.
+It has a lot of great plugins that are useful for web development. Download and install Atom to your computer.
 
 ## Building a Github Pages
 
