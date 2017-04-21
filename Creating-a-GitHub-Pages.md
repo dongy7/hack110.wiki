@@ -101,7 +101,7 @@ Let's go ahead and stage the html file we created. Go ahead and press **stage al
 
 Next, we'll commit the staged files. You can think of this step as 
 like shipping the staged changes in our loading dock. To commit, we need to provide a brief description of what
-the change is about. Writing a good commit message is an [art](https://alistapart.com/article/the-art-of-the-commit) in itself, but we'll just stick to the basics. Once you have the message written in the commit message box, press **commit**.
+the change is about. Writing a good commit message is an [art](https://chris.beams.io/posts/git-commit/) in itself, but we'll just stick to the basics. Once you have the message written in the commit message box, press **commit**.
 
 [[https://github.com/dongy7/hack110/blob/master/img/commit.PNG]]
 
@@ -125,5 +125,5 @@ You should see the following page.
 [[https://github.com/dongy7/hack110/blob/master/img/hello.PNG]]
 
 Congratulations, you have created your own GitHub pages! Currently
-our page looks very empty and simple. In our next presentation, we'll be showing you how to customize this page
+our page looks very empty and simple. In our next workshop, we'll be showing you how to customize this page
 with HTML and CSS.
