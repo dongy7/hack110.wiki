@@ -13,7 +13,11 @@ We'll be using a program called GitKraken to use the Git version control system.
 #### Setting up a Profile
 We'll first set up our user profile. Git will use this information to identify the changes that we make to our files. First click on the stacked icon on the upper right and select **Preferences**.
 
+[[https://github.com/dongy7/hack110/blob/master/img/pref.PNG]]
+
 Next, go to **Profiles** and then click on **Add A Profile**. Enter your name and the email address that you used to sign up with GitHub.
+
+[[https://github.com/dongy7/hack110/blob/master/img/profile.PNG]]
 
 #### Connecting to GitHub
 Next, we'll connect our GitHub account so that we can sync our local project with GitHub.
