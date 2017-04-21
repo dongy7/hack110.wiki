@@ -1,10 +1,10 @@
 ## Introduction
-In this tutorial, I'll be walking you through how to create you own GitHub Pages that you will use to introduce your Hackathon project! 
+In this tutorial, I'll be walking you through how to create you own GitHub Pages that you will use to introduce your Hackathon project! If you're interested in the basic idea behind Git and version control, check out this [page](https://github.com/dongy7/hack110/wiki/What-is-Version-Control%3F).
 
 ##### Table of Contents
 - [Setup](#setup)
   - [GitHub](#gitHub)
-  - [GitKraken](#gitKraken)
+  - [GitKraken](#gitkraken)
   - [Atom](#atom)
 - [Building a GitHub Pages](#building-a-github-pages)
   - [Creating a Web Page](#creating-a-web-page)
