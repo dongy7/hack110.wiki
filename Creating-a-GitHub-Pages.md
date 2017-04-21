@@ -24,6 +24,8 @@ Next, we'll connect our GitHub account so that we can sync our local project wit
 In **Preferences**, select the **Authentication** tab. Click the **Connect to GitHub** button and it will
 a web browser where you'll need to login in to allow GitKraken access to our GitHub account.
 
+[[https://github.com/dongy7/hack110/blob/master/img/auth.png]]
+
 When you're done, exit the preferences menu by click on **Exit Preferences** at the top left.
 
 ### Creating our repository
@@ -33,6 +35,8 @@ account and name the repository as **<username>.github.io**, replacing *<usernam
 Then, create a new folder called **<username>.github.io** in your computer by click on **Browse**. Select the folder
 that you just created. When you're done click **Create Repository and Clone**. This will create the repository
 on our local computer as well as on GitHub.
+
+[[https://github.com/dongy7/hack110/blob/master/img/init.PNG]]
 
 ### Atom
 To create our web page, we'll need to use a text editor. The one I'll be showing you is [Atom](https://atom.io/).
