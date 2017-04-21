@@ -10,6 +10,7 @@ In this tutorial, I'll be walking you through how to create you own GitHub Pages
   - [Creating a Web Page](#creating-a-web-page)
   - [Making our first commit](#making-our-first-commit)
     - [Staging Changes](#staging-changes)
+    - [Committing](#committing)
     - [Pushing to GitHub](#pushing-to-github)
 
 ## Setup
@@ -95,6 +96,8 @@ previous version. If you deleted a line, then you'll see that line highlighted i
 Let's go ahead and stage the html file we created. Go ahead and press **stage all changes** button on the top right corner. You can see our file is now staged. 
 
 [[https://github.com/dongy7/hack110/blob/master/img/staged.PNG]]
+
+### Committing
 
 Next, we'll commit the staged files. You can think of this step as 
 like shipping the staged changes in our loading dock. To commit, we need to provide a brief description of what
