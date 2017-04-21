@@ -9,7 +9,7 @@ which keeps track of all the files you've added as well as the individual change
 
 ## Git
 
-Git is the most widely used version control system today. Git stores the history of all the changes to a set of files in a place called the *repository*. Unlike other version control systems, every person working on the same repository has a copy of the whole repository. This means that each person can work locally and then sync their changes together at a later point. This is what makes Git so powerful and at the same time tricky to use.
+Git is the most widely used version control system today. Git stores the history of all the changes to a set of files in a place called the *repository*. Unlike other version control systems, every person working on the same repository has a copy of the whole repository. This means that each person can work locally and then sync their changes together at a later point. This is what makes Git so powerful and sometimes tricky to use.
 
 In Git, there is a concept called the *remote*. In order for people to share their work with others, there needs to exist a version of the repository that is hosted on the internet that everyone can reach. This is called a *remote repository* and is usually hosted through services like GitHub.
 
