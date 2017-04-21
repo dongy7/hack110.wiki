@@ -31,8 +31,8 @@ When you're done, exit the preferences menu by click on **Exit Preferences** at 
 ### Creating our repository
 Now that we have setup Git and GitHub, we'll create a new repository that will contain our web page.
 Click the file icon on the top left and then go to **Init** then **GitHub.com**. Select your GitHub
-account and name the repository as **<username>.github.io**, replacing *<username>* with your GitHub username.
-Then, create a new folder called **<username>.github.io** in your computer by click on **Browse**. Select the folder
+account and name the repository as **\<username\>.github.io**, replacing *\<username\>* with your GitHub username.
+Then, create a new folder called **\<username\>.github.io** in your computer by click on **Browse**. Select the folder
 that you just created. When you're done click **Create Repository and Clone**. This will create the repository
 on our local computer as well as on GitHub.
 
