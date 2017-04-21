@@ -6,12 +6,13 @@ In this tutorial, I'll be walking you through how to create you own GitHub Pages
   - [GitHub](#gitHub)
   - [GitKraken](#gitKraken)
   - [Atom](#atom)
-- [Building a Web Page]
+- [Building a GitHub Pages](#building-a-github-pages)
   - [Creating a Web Page](#creating-a-web-page)
   - [Making our first commit](#making-our-first-commit)
     - [Staging Changes](#staging-changes)
     - [Pushing to GitHub](#pushing-to-github)
 
+## Setup
 
 ### GitHub
 
@@ -54,6 +55,8 @@ on our local computer as well as on GitHub.
 ### Atom
 To create our web page, we'll need to use a text editor. The one I'll be showing you is [Atom](https://atom.io/).
 It has a lot of great plugins that make web development much easier. Download and install Atom to your computer.
+
+## Building a Github Pages
 
 ### Creating a Web Page
 Now that we have our profile set up, we'll be creating the repository that will contain our web page. The way web pages are represented is through a language called [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). It tells the web browser the structure of our web page and the various contents contained like text and images. 
