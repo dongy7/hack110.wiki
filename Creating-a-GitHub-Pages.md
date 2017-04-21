@@ -3,9 +3,9 @@ In this tutorial, I'll be walking you through how to create you own GitHub Pages
 
 ##### Table of Contents
 - [Setup](#setup)
-  - [GitHub](#GitHub)
-  - [GitKraken](#GitKraken)
-  - [Atom](#Atom)
+  - [GitHub](#gitHub)
+  - [GitKraken](#gitKraken)
+  - [Atom](#atom)
 - [Building a Web Page]
   - [Creating a Web Page](#creating-a-web-page)
   - [Making our first commit](#making-our-first-commit)
