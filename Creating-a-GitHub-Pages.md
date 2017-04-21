@@ -32,6 +32,7 @@ When you're done, exit the preferences menu by click on **Exit Preferences** at 
 Now that we have setup Git and GitHub, we'll create a new repository that will contain our web page.
 Click the file icon on the top left and then go to **Init** then **GitHub.com**. Select your GitHub
 account and name the repository as **\<username\>.github.io**, replacing *\<username\>* with your GitHub username.
+
 Then, create a new folder called **\<username\>.github.io** in your computer by click on **Browse** replacing *\<username\>* with your GitHub username. Select the folder
 that you just created. When you're done click **Create Repository and Clone**. This will create the repository
 on our local computer as well as on GitHub.
@@ -47,7 +48,12 @@ Now that we have our profile set up, we'll be creating the repository that will 
 
 Open up Atom and open the directory that you used to create your repository by going to **File** then **Open Folder** and then selecting the repository location.
 
+Next, create a new file by right clicking on the project name on the left sidebar and selecting **New File**.
+Name the file **index.html**.
+
 [[https://github.com/dongy7/hack110/blob/master/img/newfile.png]]
+
+[[https://github.com/dongy7/hack110/blob/master/img/index.PNG]]
 
 Add the following content into the new file that we created:
 ```html
