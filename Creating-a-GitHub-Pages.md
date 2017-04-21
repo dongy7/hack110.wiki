@@ -97,6 +97,7 @@ Simply click the **Push** button on the top menu. Your changes should now be syn
 
 Navigate to **<username>.github.io** in your web browser, replace *<username>* with your GitHub username.
 You should see the following page. 
+
 [[https://github.com/dongy7/hack110/blob/master/img/hello.PNG]]
 
 Congratulations, you have created your own GitHub pages! Currently
